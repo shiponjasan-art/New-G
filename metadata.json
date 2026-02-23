@@ -1,0 +1,5 @@
+{
+  "name": "Gmail Account Manager & Generator",
+  "description": "A professional tool to manage, generate, and export Gmail account details with local database storage.",
+  "requestFramePermissions": []
+}
